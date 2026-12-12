@@ -1,0 +1,13 @@
+*.log
+*.tmp
+*.bak
+.env*
+*.key
+*.pem
+*.p12
+*.db
+*.local.*
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
